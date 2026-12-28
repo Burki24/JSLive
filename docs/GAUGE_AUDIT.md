@@ -54,7 +54,7 @@ Lokaler Lauf: acht PASS mit Node 24.19.0, Playwright 1.63.0 und Edge
 155.0.4283.18. Aufruf bei bereits vorhandenem Playwright:
 
 ```powershell
-$env:NODE_PATH = 'E:\git\chartjs-plugin-streaming\node_modules'
+$env:NODE_PATH = (Resolve-Path -LiteralPath '..\chartjs-plugin-streaming\node_modules').Path
 $env:JSLIVE_BROWSER_EXECUTABLE = 'C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe'
 node tests/gauge-browser.js
 ```

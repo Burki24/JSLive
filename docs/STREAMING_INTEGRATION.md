@@ -51,7 +51,7 @@ Netzwerkzugriffe sind gesperrt. Der Check installiert keine Pakete.
 
 ```powershell
 # Node 24 und Playwright muessen vorhanden sein; NODE_PATH bei externer Installation setzen.
-$env:NODE_PATH = 'E:\git\chartjs-plugin-streaming\node_modules'
+$env:NODE_PATH = (Resolve-Path -LiteralPath '..\chartjs-plugin-streaming\node_modules').Path
 $env:JSLIVE_BROWSER_EXECUTABLE = 'C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe'
 node tests/chart-streaming-browser.js
 ```

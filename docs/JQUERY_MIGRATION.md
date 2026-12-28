@@ -73,7 +73,7 @@ Optionale Browserpruefungen (Playwright vom Aufrufer bereitgestellt, keine
 automatische Installation; Node 24 und Chromium erforderlich):
 
 ```powershell
-$env:NODE_PATH = 'E:\git\chartjs-plugin-streaming\node_modules'
+$env:NODE_PATH = (Resolve-Path -LiteralPath '..\chartjs-plugin-streaming\node_modules').Path
 $env:JSLIVE_BROWSER_EXECUTABLE = 'C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe'
 node tests/jquery-browser.js
 node tests/chart-streaming-browser.js
