@@ -15,7 +15,7 @@ Die Dateien in diesem Verzeichnis stammen aus dem gemeinsamen Repository
 | `VariablePresentationHelper.php` | 2.1.1 | `c3212189b2dffda2e582a59ab8ba5d7f2a563dc2f3ea841ec9e877e4400de650` |
 | `VariablePresentationNormalizationHelper.php` | 1.0.4 | `3f3e3043ed79b469cd7da0f81e464d097e5d526e96b0c04f8740198f653b09a2` |
 | `VisualizationAssetHelper.php` | 1.1.5 | `cdb0525571bb004342dc061cf4641454b1815bb5fa32768edd4c3a16afec0bde` |
-| `VisualizationThemeConfigurationHelper.php` | 1.0.2 | `a0319239cf638dc42586fc77b16986f33f8b08387dec4bfc8d734dd2c5a1b316` |
+| `VisualizationThemeConfigurationHelper.php` | 1.0.3 | `17caa77f8446651e11852ef0719525122ea2bd92a4d7d36d319039d6ee2cab14` |
 | `HelperTranslationHelper.php` | 1.0.2 | `7c0184b51923e3f4f78fb150d403ea092b0117b0b01fb5c04fdc4568b269ebdd` |
 | `VisualizationThemeHelper.php` | 1.1.2 | `ffd5ba38a26191fd40c5900f8338ae520fa12904474493712eac7975304f4672` |
 
