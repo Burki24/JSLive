@@ -77,14 +77,14 @@
             "source_sha": "ce2038f4d5f82d32b7c2c8cfc388fc31a0057e96"
         },
         "VisualizationThemeConfigurationHelper": {
-            "version": "1.0.2",
-            "sha256": "a0319239cf638dc42586fc77b16986f33f8b08387dec4bfc8d734dd2c5a1b316",
+            "version": "1.0.3",
+            "sha256": "17caa77f8446651e11852ef0719525122ea2bd92a4d7d36d319039d6ee2cab14",
             "path": "libs/helper/VisualizationThemeConfigurationHelper.php",
-            "source_sha": "657dc31a23bf529cc019682c0099d48418f9acc1",
+            "source_sha": "d4c2990ce9046af3345be6734deeb6f2fbd58772",
             "assets": [
                 {
                     "path": "libs/helper/translations/VisualizationThemeConfigurationHelper.json",
-                    "sha256": "d6bdb94af8fe86647f2350be25b6bed1aee481bc6866bf205a7537e2d5b533bc"
+                    "sha256": "443e05205d5c6563ec365073a14d0230136552a3fb97a9b55a262f4a55831b51"
                 }
             ],
             "dependencies": [
